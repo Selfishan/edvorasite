@@ -1,1 +1,0 @@
-Place your real Android APK in this folder and name it edvora.apk. The website download buttons expect assets/edvora.apk.
